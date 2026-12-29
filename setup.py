@@ -12,7 +12,7 @@ with open('HISTORY.rst') as history_file:
     history = history_file.read()
 
 requirements = [
-    'zeep==4.2.1',
+    'zeep>=5.0.1,<6',
 ]
 
 setup_requirements = [
@@ -35,6 +35,7 @@ setup(
     packages=find_packages(include=['epages_provisioning']),
     include_package_data=True,
     install_requires=requirements,
+    python_requires='>=3.11',
     license="MIT license",
     zip_safe=False,
     keywords='epages_provisioning',
@@ -43,8 +44,9 @@ setup(
         'Intended Audience :: Developers',
         'License :: OSI Approved :: MIT License',
         'Natural Language :: English',
-        'Programming Language :: Python :: 2.7',
-        'Programming Language :: Python :: 3.6',
+        'Programming Language :: Python :: 3',
+        'Programming Language :: Python :: 3.11',
+        'Programming Language :: Python :: 3.12',
     ],
     test_suite='tests',
     tests_require=test_requirements,
